@@ -1,0 +1,14 @@
+# Rust
+/target/
+Cargo.lock
+
+# Config with secrets
+config.toml
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,15 @@
+[mantle]
+rpc_url = "https://rpc.mantle.xyz"
+chain_id = 5000
+private_key = ""
+
+[fluxion]
+router_address = "0x5628a59dF0ECAC3f3171f877A94bEb26BA6DFAa0"
+wmnt_address = "0xF8eB3a155D5170E91bf8A37c28f3939e71A4a5C2"
+pool_fee = 3000
+slippage_bps = 100
+deadline_secs = 1200
+
+[printr]
+api_base_url = "https://api-preview.printr.money"
+api_key = ""

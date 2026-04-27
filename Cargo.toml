@@ -1,0 +1,25 @@
+[package]
+name = "mantle-token-launch-script"
+version = "0.1.0"
+edition = "2021"
+description = "Create tokens via Printr API; swap on Printr and Fluxion (Mantle)"
+
+[[bin]]
+name = "mantle-token-launch-script"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+ethers = { version = "2", features = ["abigen", "rustls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+config = "0.14"
+thiserror = "1"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+dotenvy = "0.15"
+clap = { version = "4", features = ["derive"] }
+hex = "0.4"
+reqwest = { version = "0.12", features = ["json"] }
+base64 = "0.22"
