@@ -26,6 +26,12 @@ Create `config.toml` from the template:
 cp example.config.toml config.toml
 ```
 
+Windows PowerShell:
+
+```powershell
+Copy-Item .\example.config.toml .\config.toml
+```
+
 Minimum config fields:
 
 - `mantle.rpc_url`

@@ -5,7 +5,7 @@ private_key = ""
 
 [fluxion]
 router_address = "0x5628a59dF0ECAC3f3171f877A94bEb26BA6DFAa0"
-wmnt_address = "0xF8eB3a155D5170E91bf8A37c28f3939e71A4a5C2"
+wmnt_address = "0x78c1b0C915c4FAA5FffA6CAbf0219DA63d7f4cb8"
 pool_fee = 3000
 slippage_bps = 100
 deadline_secs = 1200
